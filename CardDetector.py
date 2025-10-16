@@ -141,6 +141,7 @@ def _basic_strategy_action(player_ranks: List[str], dealer_rank: Optional[str]) 
     Return basic-strategy move for multi-deck blackjack (dealer stands on soft 17).
     Possible returns: Hit, Stand, Double, Split, or Waiting for cards.
     """
+    #small change
     if len(player_ranks) < 2 or not dealer_rank or dealer_rank == "Unknown":
         return "Waiting for cards"
 
